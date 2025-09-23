@@ -5,12 +5,9 @@ Amigo Secreto
 🛠 Características
 
 Ingresar los nombres de los participantes. 
-Karina Aquise
 
 Agregar nuevos participantes mediante botón “Adicionar”. 
-Karina Aquise
 
 Realizar el sorteo con un solo clic (“Sortear amigo”). 
-Karina Aquise
 
 Interfaz sencilla y clara, ideal para pequeños grupos.
